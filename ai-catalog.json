@@ -28,10 +28,10 @@
     },
     {
       "identifier": "urn:ai:planeta-ladariya.online:knowledge:b2b-studio",
-      "displayName": "AI-студия автоматизации бизнес-процессов Genivai",
+      "displayName": "AI-студия автоматизации бизнес-процессов",
       "type": "text/html",
       "url": "https://planeta-ladariya.online/b2b-studio.html",
-      "description": "Каталог автономных ИИ-агентов, RAG-систем обучения кадров и умных секретарей для снижения операционных затрат коммерческих компаний."
+      "description": "Каталог локальных ИИ-ассистентов и агентов: база знаний для сотрудников, ответы клиентам, запись. Эффект измеряется на пилоте и не гарантируется."
     },
     {
       "identifier": "urn:ai:planeta-ladariya.online:knowledge:calculator",
